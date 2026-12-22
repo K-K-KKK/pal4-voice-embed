@@ -9,6 +9,15 @@
       "size": 337779383,
       "homepage": "https://github.com/K-K-KKK/pal4-voice-embed",
       "update_url": "https://raw.githubusercontent.com/K-K-KKK/pal4-voice-embed/main/feeds/dbqw.voice_embed/update.json"
+    },
+    {
+      "id": "dbqw.no_minimize",
+      "name": "仙剑奇侠传四 后台不最小化",
+      "description": "切换后台（Alt+Tab、点击其他窗口）时拦截原版在失去激活时调用的最小化，让游戏窗口继续留在桌面后台；同时保留手动最小化按钮与游戏原有失焦处理。",
+      "version": "1.0.0",
+      "size": 15890,
+      "homepage": "https://github.com/K-K-KKK/pal4-no-minimize",
+      "update_url": "https://raw.githubusercontent.com/K-K-KKK/pal4-no-minimize/main/feeds/dbqw.no_minimize/update.json"
     }
   ]
 }
