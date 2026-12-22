@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "id": "dbqw.voice_embed",
+      "name": "仙剑奇侠传四 内嵌配音（NPC 语音）",
+      "description": "把内嵌 NPC 配音移植为 PAL4Plus 原生 MOD：在游戏进程内直接识别对白并播放 2633 句补录语音（覆盖外挂配音包全部 2584 条 NPC 台词），不改游戏原文件、保留官方剧情语音，支持关窗即停与快速换 NPC。",
+      "version": "1.0.1",
+      "size": 337778013,
+      "homepage": "https://github.com/K-K-KKK/pal4-voice-embed",
+      "update_url": "https://raw.githubusercontent.com/K-K-KKK/pal4-voice-embed/main/feeds/dbqw.voice_embed/update.json"
+    }
+  ]
+}
