@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "dbqw.voice_embed",
+  "version": "1.0.1",
+  "name": "仙剑奇侠传四 内嵌配音（NPC 语音）",
+  "author": "懷●尐┡蔢",
+  "description": "把内嵌 NPC 配音移植为 PAL4Plus 原生 MOD：在游戏进程内直接识别对白并播放 2633 句补录语音（覆盖外挂配音包全部 2584 条 NPC 台词），不改游戏原文件、保留官方剧情语音，支持关窗即停与快速换 NPC。",
+  "homepage": "https://github.com/K-K-KKK/pal4-voice-embed",
+  "public_key": "a5cd19a612051632ef7b7907685001351b1e4763d81c6db95bd064f43c8604b32f985ca28863f7b7caf02df05dac4974da2fad148d14dcc108c0d2853ae5806f",
+  "url": "https://github.com/K-K-KKK/pal4-voice-embed/releases/download/v1.0.1/dbqw.voice_embed-1.0.1.p4mod.zip",
+  "size": 337778013,
+  "sha256": "62fdc94146073ab3b068fff250ab0140ec36a7e7216ab33c987905aa5c3c10d5",
+  "notes": "v1.0.1\n- 补全 mod.json 的 homepage 与 update_url，支持 PAL4Plus 网络安装、在线更新与作者目录收录。\n- 功能与 v1.0.0 一致：内嵌 NPC 配音 2633 句，覆盖外挂配音包全部 2584 条 NPC 台词；保留官方剧情语音，不修改游戏原文件。\n- 支持关窗即停（点击/空格/回车约 0.2 秒内停音）、快速开关窗与切换 NPC 后首句重播、不串音。\n- 运行日志与缓存仍写入 mods\\dbqw_voice_embed_runtime\\，不改动已安装包内文件。"
+}
